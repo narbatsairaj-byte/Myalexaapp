@@ -20,7 +20,7 @@ speak("Hello Boss, I am Alexa. How can I help you?")
 }
 ​override fun onInit(status: Int) {
 if (status == TextToSpeech.SUCCESS) {
-tts.language = Locale.ENGLISH
+tts.language = Locale.{default}
 tts.setPitch(1.1f)
 statusText.text = "Alexa is ready, Boss"
 }
